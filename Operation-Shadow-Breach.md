@@ -15,3 +15,12 @@ This company uses 2.4.49 version of Apache and this is not the current version.
 <img width="657" height="350" alt="image" src="https://github.com/user-attachments/assets/03e75e79-1c62-4b8a-a32b-590767e6d2c4" />
 
 # Stage 2: Research
+
+Task:
+Research Apache vulnerabilities. Find the answer to question number two to move on to the next level. 
+
+Question 2: What CVE is associated with Apache 2.4.49 that allows path traversal? What is path traversal?
+
+* CVE-2021-41773 
+
+This vulnerability affects Apache HTTP server 2.4.49 thus allowing path traversal due to improper input validation.
