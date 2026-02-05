@@ -29,4 +29,17 @@ Question 2: What CVE is associated with Apache 2.4.49 that allows path traversal
 
 <img width="1188" height="601" alt="image" src="https://github.com/user-attachments/assets/20623446-2748-44a5-bcae-cc6dd7bb6b56" />
 
+# Stage 3: Threat Intelligence
+
+Task:
+
+Based on your findings, research the following:
+
+Research the Apache vulnerability discovered
+
+Determine what type of attack it enables
+
+Find the MITRE ATT&CK technique ID for **"Exploit Public-Facing Application"**
+
+Question 3: What is the MITRE ATT&CK Technique ID?
 
