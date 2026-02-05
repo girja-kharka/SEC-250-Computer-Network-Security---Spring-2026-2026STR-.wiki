@@ -143,6 +143,8 @@ Hint 3: Look for hidden things in the web root directory!
 
 1. Describe the complete attack path you took from initial reconnaissance to gaining SSH access. What were the critical steps?
 
+**Initially we started with the looking up the web page of the company for their current version of Apache, their personal information like the email address, what vulnerabilities their Apache had. After getting all that information we scanned their network through which we s=found that they had their ssh open which could be used to remotely login/enter their network. We already had their email which we got through their web page and with help of one of the people working there we got a admin password through which we got into their system with admin privilege. After that we got into their root directory for any secretive info and found a file containing their company's confidential data.**  
+
 2. If you were TechNova's security team, at which stage do you think you could you have detected this attack? How?
 
 3. Rate the severity of the Apache 2.4.49 vulnerability on a scale of 1-10. Justify your rating using CVSS scores and business context.
