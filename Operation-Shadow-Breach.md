@@ -15,6 +15,7 @@ Question 1: What version of Apache is this company using? Is it the current vers
 <img width="657" height="350" alt="image" src="https://github.com/user-attachments/assets/03e75e79-1c62-4b8a-a32b-590767e6d2c4" />
 
 
+
 # Stage 2: Research
 
 Task:
@@ -29,6 +30,7 @@ Question 2: What CVE is associated with Apache 2.4.49 that allows path traversal
 **This vulnerability affects Apache HTTP server 2.4.49 thus allowing path traversal due to improper input validation.**
 
 <img width="1188" height="601" alt="image" src="https://github.com/user-attachments/assets/20623446-2748-44a5-bcae-cc6dd7bb6b56" />
+
 
 
 # Stage 3: Threat Intelligence
@@ -50,6 +52,7 @@ Question 3: What is the MITRE ATT&CK Technique ID?
 <img width="1189" height="648" alt="image" src="https://github.com/user-attachments/assets/20552345-441c-470c-92c4-7d44bff78b93" />
 
 
+
 # Stage 4: Network Discovery
 
 Task:
@@ -67,6 +70,7 @@ Research the ports and services. Which service can be used to start a remote ses
 **Port 22 ssh can be used to start a remote session on the target VM.** 
 
 <img width="645" height="508" alt="image" src="https://github.com/user-attachments/assets/6f225556-4896-4641-b861-5798f5b72409" />
+
 
 
 # Stage 5: Find a Username
@@ -92,6 +96,7 @@ Question 5: What is the username of the privileged account? Could any of the oth
 <img width="1223" height="300" alt="image" src="https://github.com/user-attachments/assets/45ff3cf2-f26d-41bb-a1a4-adf4e63c2ce9" />
 
 
+
 # Stage 6: Encrypted Password
 
 Task: 
@@ -100,6 +105,59 @@ One of your friends heard about your mission and slipped you an encrypted passwo
 
 Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc
 
+<img width="1851" height="525" alt="image" src="https://github.com/user-attachments/assets/12486ffb-f3e0-4621-8f28-d9fa7b7c7835" />
+
 Your friend believes this is encrypted with either Atbash or Caesar cipher. Solve for the password.
 
 Question 6: What is the decrypted password?
+
+**Think-Collect-Practical-Best-Gift**
+
+
+
+# Stage 7: Put the Clues Together…
+
+Task:
+
+You now have a username, a password, and the IP address of the web server for TechNova Solutions. Use SSH to get into the network. Poke around and see if you find anything interesting regarding the risk level of the Apache vulnerability (think of directories in strange places).
+
+Question 7:  What did you find? Tell the instructor to move to the next stage.
+
+**We found their Business Case for Test Server Retention as shown in the images below which had a lot of information.** 
+
+Hint 1: The IP address was found in stage 1.
+
+Hint 2: The syntax for starting an SSH session from the terminal is ssh **username@ip_address**. For example, luna@172.16.50.5.
+
+Hint 3: Look for hidden things in the web root directory!
+
+<img width="759" height="553" alt="image" src="https://github.com/user-attachments/assets/af971882-c10c-4eb3-80b2-86f3f88dff47" />
+
+<img width="801" height="640" alt="image" src="https://github.com/user-attachments/assets/4ea44efb-0bba-4deb-ae0d-046d5cf3c086" />
+
+<img width="664" height="662" alt="image" src="https://github.com/user-attachments/assets/bcf43393-7e3c-4184-9598-198de18273f1" />
+
+
+
+# Reflection
+
+1. Describe the complete attack path you took from initial reconnaissance to gaining SSH access. What were the critical steps?
+
+2. If you were TechNova's security team, at which stage do you think you could you have detected this attack? How?
+
+3. Rate the severity of the Apache 2.4.49 vulnerability on a scale of 1-10. Justify your rating using CVSS scores and business context.
+
+4. After reading the risk acceptance form, explain WHY TechNova chose to  keep the vulnerable server running instead of patching immediately.
+
+5. Do you agree or disagree with TechNova's decision? Support your answer with specific reasoning about business vs. security trade-offs.
+
+6. What compensating controls (safety measures) did TechNova put in place to reduce risk while keeping the vulnerable server running?
+
+7. Are these compensating controls adequate? What additional controls would you recommend?
+
+8. Is it ethical for a company to knowingly run vulnerable systems? 
+
+9. Under what circumstances is this acceptable vs. negligent?
+
+10. If TechNova were breached by a real attacker, should the leadership team face legal consequences? Why or why not?
+
