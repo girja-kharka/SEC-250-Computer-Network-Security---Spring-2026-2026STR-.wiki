@@ -1,0 +1,10 @@
+# Stage 1: OSINT
+
+Access the following web pages from your SEC-250 Kali VM
+http://192.168.2.103/index.html
+http://192.168.2.103/LinkedIn.html
+http://192.168.2.103/GitHub.html
+
+Question 1: What version of Apache is this company using? Is it the current version?
+Apache version this company is using is 2.4.49. And this is not the current version. 
+<img width="657" height="350" alt="image" src="https://github.com/user-attachments/assets/03e75e79-1c62-4b8a-a32b-590767e6d2c4" />
