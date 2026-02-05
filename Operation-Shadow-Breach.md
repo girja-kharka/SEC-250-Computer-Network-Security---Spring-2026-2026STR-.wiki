@@ -1,8 +1,11 @@
 # Stage 1: OSINT
 
 Access the following web pages from your SEC-250 Kali VM
+
 http://192.168.2.103/index.html
+
 http://192.168.2.103/LinkedIn.html
+
 http://192.168.2.103/GitHub.html
 
 Question 1: What version of Apache is this company using? Is it the current version?
