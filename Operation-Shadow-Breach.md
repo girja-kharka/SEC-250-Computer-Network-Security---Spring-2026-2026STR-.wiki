@@ -77,7 +77,7 @@ During this stage, you are trying to find a username you could use to SSH into a
 
 Question 5: What is the username of the privileged account? Could any of the other accounts be privileged?
 
-**Sarah Johnson, Mike Chen, Alex Rodriguez, and Dr. Emily Watson cold have privileged account as they are in the leadership team. There might be other privileged account but this is close to all the public information that could be found. **
+**Sarah Johnson, Mike Chen, Alex Rodriguez, and Dr. Emily Watson cold have privileged account as they are in the leadership team. There might be other privileged account but this is close to all the public information that could be found.**
 
 **Email:**
 
