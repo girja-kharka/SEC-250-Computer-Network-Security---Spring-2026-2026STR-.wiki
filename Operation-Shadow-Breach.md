@@ -147,9 +147,15 @@ Hint 3: Look for hidden things in the web root directory!
 
 2. If you were TechNova's security team, at which stage do you think you could you have detected this attack? How?
 
+**If I were to be a TechNova's security team I would have detected this attack at the exploitation level/ during the ssh login tries as there were many failed attempts.** 
+
 3. Rate the severity of the Apache 2.4.49 vulnerability on a scale of 1-10. Justify your rating using CVSS scores and business context.
 
+**I would rate it a solid 9 because it got many vulnerability like network attack vector, low attack complexity, near no non privileges required, and high confidentiality impact.** 
+
 4. After reading the risk acceptance form, explain WHY TechNova chose to  keep the vulnerable server running instead of patching immediately.
+
+
 
 5. Do you agree or disagree with TechNova's decision? Support your answer with specific reasoning about business vs. security trade-offs.
 
