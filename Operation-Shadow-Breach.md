@@ -67,3 +67,39 @@ Research the ports and services. Which service can be used to start a remote ses
 **Port 22 ssh can be used to start a remote session on the target VM.** 
 
 <img width="645" height="508" alt="image" src="https://github.com/user-attachments/assets/6f225556-4896-4641-b861-5798f5b72409" />
+
+
+# Stage 5: Find a Username
+
+Task:
+
+During this stage, you are trying to find a username you could use to SSH into a computer at TechNova Solutions. Continue to OSINT them until you find a username that could give us privileges on the target system. It needs to be a user who will likely have privileged credentials. 
+
+Question 5: What is the username of the privileged account? Could any of the other accounts be privileged?
+
+**Sarah Johnson, Mike Chen, Alex Rodriguez, and Dr. Emily Watson cold have privileged account as they are in the leadership team. There might be other privileged account but this is close to all the public information that could be found. **
+
+**Email:**
+
+**sjohnson @technova.local**
+
+**mchen @technova.local**
+
+**arodriguez @technova.local**
+
+**ewatson @technova.local**
+
+<img width="1223" height="300" alt="image" src="https://github.com/user-attachments/assets/45ff3cf2-f26d-41bb-a1a4-adf4e63c2ce9" />
+
+
+# Stage 6: Encrypted Password
+
+Task: 
+
+One of your friends heard about your mission and slipped you an encrypted password that they believe belongs to the privileged accounts you found:
+
+Cqrwt-Lxuunlc-Yajlcrlju-Knbc-Proc
+
+Your friend believes this is encrypted with either Atbash or Caesar cipher. Solve for the password.
+
+Question 6: What is the decrypted password?
