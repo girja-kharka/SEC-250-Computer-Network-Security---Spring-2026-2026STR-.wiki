@@ -14,4 +14,4 @@ This company uses 2.4.49 version of Apache and this is not the current version.
 
 <img width="657" height="350" alt="image" src="https://github.com/user-attachments/assets/03e75e79-1c62-4b8a-a32b-590767e6d2c4" />
 
-## Stage 2: Research
+# Stage 2: Research
