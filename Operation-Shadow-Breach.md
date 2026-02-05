@@ -14,6 +14,7 @@ Question 1: What version of Apache is this company using? Is it the current vers
 
 <img width="657" height="350" alt="image" src="https://github.com/user-attachments/assets/03e75e79-1c62-4b8a-a32b-590767e6d2c4" />
 
+
 # Stage 2: Research
 
 Task:
@@ -29,6 +30,7 @@ Question 2: What CVE is associated with Apache 2.4.49 that allows path traversal
 
 <img width="1188" height="601" alt="image" src="https://github.com/user-attachments/assets/20623446-2748-44a5-bcae-cc6dd7bb6b56" />
 
+
 # Stage 3: Threat Intelligence
 
 Task:
@@ -43,3 +45,25 @@ Find the MITRE ATT&CK technique ID for **"Exploit Public-Facing Application"**
 
 Question 3: What is the MITRE ATT&CK Technique ID?
 
+**MITRE ATT&CK Technique ID:T1190**
+
+<img width="1189" height="648" alt="image" src="https://github.com/user-attachments/assets/20552345-441c-470c-92c4-7d44bff78b93" />
+
+
+# Stage 4: Network Discovery
+
+Task:
+
+Using your Kali Linux box, perform a network scan to identify open ports. Use the following syntax for your nmap scan:
+
+**nmap -sV -sC -p- 192.168.2.103**
+
+Question four: What ports are open and what services are running? 
+
+**Port 21 ftp, port 22 ssh, port 80 http were running.**
+
+Research the ports and services. Which service can be used to start a remote session on the target VM?
+
+**Port 22 ssh can be used to start a remote session on the target VM.** 
+
+<img width="645" height="508" alt="image" src="https://github.com/user-attachments/assets/6f225556-4896-4641-b861-5798f5b72409" />
