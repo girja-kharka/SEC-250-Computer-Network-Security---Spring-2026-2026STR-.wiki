@@ -155,17 +155,28 @@ Hint 3: Look for hidden things in the web root directory!
 
 4. After reading the risk acceptance form, explain WHY TechNova chose to  keep the vulnerable server running instead of patching immediately.
 
-
+**In my opinion they chose it keep it the old way because it costs less and they though security teams monitoring weekly is enough. Additionally there were no risk from external threat, as the malicious person would have to get into the system in order to mess things up.** 
 
 5. Do you agree or disagree with TechNova's decision? Support your answer with specific reasoning about business vs. security trade-offs.
 
+**I disagree because it has a high severity/high risk of exploitation, it doesn't require authentication, and exposes sensitive data as they can easily get in the root directory all this can cause public image loss and people will stop investing and believing in the company leading to bankruptcies.**
+
 6. What compensating controls (safety measures) did TechNova put in place to reduce risk while keeping the vulnerable server running?
+
+**They included weekly check-in of logs.** 
 
 7. Are these compensating controls adequate? What additional controls would you recommend?
 
+**No it is not, because an attack could happen anytime, therefore they could have patched the vulnerability as soon as they found it and on top of that they should have also added more authentication process/ apply defense in depth strategy to avoid any attacks.** 
+
 8. Is it ethical for a company to knowingly run vulnerable systems? 
+
+**No it is not as it puts the users at risks.** 
 
 9. Under what circumstances is this acceptable vs. negligent?
 
+**Running a vulnerable system is acceptable if they got strong backups and controls. It is negligent when high severity, exploitable vulnerbility is left without any vigilance and unpatched.** 
+
 10. If TechNova were breached by a real attacker, should the leadership team face legal consequences? Why or why not?
 
+**Yes, because they knowingly left the high severity vulnerability unpatched which could have ended as a loss for both the company and its user especially lossing sensitive data.**  
