@@ -54,7 +54,7 @@
 
 3. Which neighbor's blocked web attempts appear in your logs? Why?
 
-* Neighbor 2 web attempts were blocked because of the firewall rule where it blocked port 80. To be more detailed neighbor 2 send a requests to IIS first which recorded the time, IP address and the status and after all that the firewall rule blocks the connection through which he cannot log into the web site and we can see the log in the IIS. 
+* Neighbor 2 web attempts were blocked because of the firewall rule where it blocked port 80. To explain in a detailed way from my understanding neighbor 2 send a requests to IIS first which recorded the time, IP address and the status and after all that the firewall rule blocks the connection through which he cannot log into the web site and we can see the log in the IIS. 
 
 4. If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
 
