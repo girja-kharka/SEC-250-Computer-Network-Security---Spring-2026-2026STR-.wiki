@@ -30,7 +30,7 @@
 
 ### Exploit 3
 
-**Converting the account into an admin user. **
+**Converting the account into an admin user.**
 
 <img width="1222" height="202" alt="image" src="https://github.com/user-attachments/assets/6a2ec298-38d7-4b37-8b58-f0397de1177c" />
 
