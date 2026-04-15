@@ -49,11 +49,37 @@ I see port 5555.
 
 **Filter for TCP traffic during your Quick Scan Plus. Do you see a full 3-way handshake on any ports? What does the presence or absence of a handshake tell you about whether a port is open or closed?**
 
-
+There was a full 3-way handshake on port 80. If there is complete presence of handshake it means that the port is up and running and vice versa. 
 
 **Can you find the netcat traffic in your capture? What port does it appear on, and what protocol is it using?**
 
+The netcat traffic appear on port 5555 and it appears as a TCP protocol. 
+
 **If you were a defender reviewing this capture without knowing a scan had occurred, what would alert you that a scan was happening? List at least two indicators.**
 
-**Export a screenshot of the packet capture timeline. What does the traffic volume tell you about how "loud" an NMap scan is?**
+There might be some unusual sign as incomplete SYN packets and multiple connection attempts on random ports. 
 
+
+***
+
+# Deliverable 5: Research & Reflection
+
+**From what you saw, what do you believe are the top 3 security risks on the scanned systems? How would you begin to address these vulnerabilities?**
+
+First security risk would be the open http port which is vulnerable to exploits. Secondly is the exposed netcat port 5555 which be able to grand unauthorized access to the system. And thirdly is the outdated Linux kernel which got many vulnerability and can be exploited. 
+
+**How does network scanning help both attackers and defenders? What does this tell you about regular security audits?**
+
+As for the attackers they scan scan the network for open port services and exploit them and for defenders they can scan the network and proactively fix the issue. 
+
+**What are the key differences between “Quick scan plus” and “Intense scan plus UDP”, and when would you use each in a real world scenario?**
+
+Quick scan plus focuses on fast assessment of a host’s open TCP ports and services and intense scan plus UDP detect services that run on UDP (DNS, SNMP, etc.) and perform deeper security checks.
+
+**Why do you think some ports show as “filtered” instead of “open” or “closed”? What does this tell you about network configuration?**
+
+Filtered port the the ports that is actively being blocked by the firewall, IPS and packet filter. This tells that the particular ports are being intentionally being blocked by the network. 
+
+**Why is it important to only scan networks and systems you have permission to scan? What could be the consequences of doing so unauthorized?**
+
+It is important to only scan networks and systems you have permission to because scanning unallowed networks are considered illegal and the person might face some legal action, fines, criminal charges, and potential network disruption. There for it is best to get explicit permission before hand. 
